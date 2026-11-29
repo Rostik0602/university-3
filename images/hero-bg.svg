@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="410" viewBox="0 0 400 410">
+  <g fill="none" stroke="#ebf3fa" stroke-width="12">
+    <circle cx="180" cy="180" r="170" fill="#f6f8fa"/>
+    <ellipse cx="180" cy="180" rx="78" ry="170"/>
+    <line x1="19" y1="126" x2="341" y2="126"/>
+    <line x1="19" y1="234" x2="341" y2="234"/>
+  </g>
+  <rect x="186" y="175" width="260" height="250" rx="26" fill="#fafafa"/>
+  <g stroke="#ebf3fa" stroke-width="12">
+    <rect x="207" y="196" width="230" height="201" rx="12" fill="#f6f8fa"/>
+    <line x1="207" y1="263" x2="437" y2="263"/>
+    <line x1="207" y1="330" x2="437" y2="330"/>
+  </g>
+  <g fill="#fbfcfd">
+    <circle cx="239" cy="229.5" r="8.5"/>
+    <circle cx="276" cy="229.5" r="8.5"/>
+    <circle cx="239" cy="296.5" r="8.5"/>
+    <circle cx="276" cy="296.5" r="8.5"/>
+    <circle cx="239" cy="363.5" r="8.5"/>
+    <circle cx="276" cy="363.5" r="8.5"/>
+  </g>
+</svg>
